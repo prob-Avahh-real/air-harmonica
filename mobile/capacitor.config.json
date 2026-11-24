@@ -1,0 +1,11 @@
+{
+  "appId": "com.airharmonica.app",
+  "appName": "空气口琴",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
